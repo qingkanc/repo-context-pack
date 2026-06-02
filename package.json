@@ -1,0 +1,35 @@
+{
+  "name": "repo-context-pack",
+  "version": "0.1.0",
+  "description": "Generate a concise LLM_CONTEXT.md for a local repository.",
+  "type": "module",
+  "bin": {
+    "repo-context-pack": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "llm",
+    "context",
+    "cli",
+    "repository",
+    "ai-coding"
+  ],
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
